@@ -1,0 +1,199 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0D1117;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    min-height: 100vh;
+}
+
+.div1{
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 23px;
+    font-family: 'Lato', sans-serif;
+}
+
+.div1 .img1 {
+    height: 47px;
+    width: 47px;
+    margin-top: 32px;
+    margin-bottom: 25px;
+}
+
+.div2 {
+    width: 312px;
+    background: #161B22;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    outline: 0.5px solid #2b3038;
+}
+
+.div2 .input-box {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.input-box input {
+    width: 90%;
+    background-color: #0D1117;
+    border: thin;
+    border-radius: 5px;
+    padding: 7px 21px 7px 7px;
+    color: white;
+    outline: 0.5px solid #2b3038;
+    
+}
+
+.floating-label{
+    display: flex;
+    margin-bottom: 10px;
+    font-size: 13px;
+    text-align: center;
+    font-family: 'Noto Sans Pahawh Hmong', sans-serif;
+
+}
+
+.floating-label1{
+  display: flex;
+  margin-bottom: 10px;
+  font-size: 13px;
+  text-align: center;
+  padding-right: 115px;
+  margin-top:10px;
+  font-family: 'Noto Sans Pahawh Hmong', sans-serif;
+
+}
+
+.fgpass{
+  text-decoration: none;
+  color:#2F81D4;
+  display: flex;
+  padding-left: 115px;
+}
+
+.acccreate{
+  color:#2F81D4;
+  font-size: 14px;
+  text-decoration: none;
+
+}
+
+.passkey {
+  text-decoration: none;
+  color:#2F81D4;
+  font-size: 14px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.NTG {
+  color:white;
+  font-size: 13px;
+  margin-bottom: 10px;
+  font-family: 'Noto Sans Pahawh Hmong', sans-serif;
+}
+
+.div3 {
+  margin: 30px 0;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    width: 312px;
+    background: none;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+    outline: 0.5px solid #2b3038;
+    font-family: 'Noto Sans Pahawh Hmong', sans-serif;
+}
+
+.button-3 {
+    appearance: none;
+    background-color: #238636;
+    border: 1px solid rgba(27, 31, 35, .15);
+    border-radius: 6px;
+    box-shadow: rgba(27, 31, 35, .1) 0 1px 0;
+    box-sizing: border-box;
+    color: #fff;
+    cursor: pointer;
+    display: inline-block;
+    font-family: -apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    padding: 6px 16px;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    vertical-align: middle;
+    white-space: nowrap;
+    width: 90%;
+    margin-top: 20px;
+    outline: 0.5px solid #2b3038;
+  }
+  
+  .button-3:focus:not(:focus-visible):not(.focus-visible) {
+    box-shadow: none;
+    outline: none;
+  }
+  
+  .button-3:hover {
+    background-color: #2c974b;
+  }
+  
+  .button-3:focus {
+    box-shadow: rgba(46, 164, 79, .4) 0 0 0 3px;
+    outline: none;
+  }
+  
+  .button-3:disabled {
+    background-color: #94d3a2;
+    border-color: rgba(27, 31, 35, .1);
+    color: rgba(255, 255, 255, .8);
+    cursor: default;
+  }
+  
+  .button-3:active {
+    background-color: #298e46;
+    box-shadow: rgba(20, 70, 32, .2) 0 1px 0 inset;
+  }
+
+  nav {
+    flex: 1;
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 60px;
+  }
+
+  nav ul li {
+    list-style: none;
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 11px;
+    font-family: 'Noto Sans Pahawh Hmong', sans-serif;
+  }
+
+  nav ul li a{
+    text-decoration: none;
+    color: #2F81D4;
+
+  }
+
+  nav ul li .cgs{
+    text-decoration: none;
+    color: grey;
+  }
